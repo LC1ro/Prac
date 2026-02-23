@@ -11,7 +11,6 @@
         <div style="
             width: 88px; height: 88px;
             background: #dcfce7;
-            border-radius: 50%;
             display: flex; align-items: center; justify-content: center;
             margin: 0 auto 32px;
             font-size: 40px;
@@ -47,7 +46,6 @@
                     font-size: 12px;
                     font-weight: 700;
                     padding: 4px 12px;
-                    border-radius: 20px;
                 ">ОПЛАЧЕНО</div>
             </div>
 

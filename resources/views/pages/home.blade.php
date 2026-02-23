@@ -22,30 +22,27 @@
             position: absolute; top: -80px; right: -80px;
             width: 480px; height: 480px;
             border: 1px solid rgba(255,255,255,.06);
-            border-radius: 50%;
         "></div>
         <div style="
             position: absolute; top: 40px; right: 40px;
             width: 280px; height: 280px;
             border: 1px solid rgba(255,255,255,.05);
-            border-radius: 50%;
         "></div>
         <div style="
             position: absolute; bottom: -120px; left: -60px;
             width: 360px; height: 360px;
             border: 1px solid rgba(255,255,255,.04);
-            border-radius: 50%;
         "></div>
     </div>
 
     <div class="container" style="position: relative;">
-        <p class="fade-up" style="
+        <p class="" style="
             font-size: 13px; font-weight: 600; letter-spacing: 2px;
             text-transform: uppercase; color: var(--clr-accent);
             margin: 0 0 20px;
         ">Открыт ежедневно с 10:00 до 22:00</p>
 
-        <h1 class="fade-up fade-up-delay-1" style="
+        <h1 class="" style="
             font-size: clamp(36px, 6vw, 72px);
             font-weight: 800;
             line-height: 1.1;
@@ -54,7 +51,7 @@
             max-width: 680px;
         ">Каток под<br>открытым небом</h1>
 
-        <p class="fade-up fade-up-delay-2" style="
+        <p class="" style="
             font-size: 18px;
             color: rgba(248,250,252,.65);
             max-width: 480px;
@@ -65,7 +62,7 @@
             Входной билет — 300₽. Прокат коньков — от 150₽/час.
         </p>
 
-        <div class="fade-up fade-up-delay-3" style="display: flex; gap: 16px; flex-wrap: wrap;">
+        <div class="" style="display: flex; gap: 16px; flex-wrap: wrap;">
             <a href="{{ route('booking.create') }}" class="btn btn-primary" style="font-size: 16px; padding: 14px 32px;">
                 Купить билет
             </a>
@@ -157,21 +154,22 @@
             </div>
 
             <div style="
-                background: var(--clr-accent);
+                background: rgba(255,255,255,.06);
+                border: 1px solid rgba(255,255,255,.1);
                 border-radius: var(--radius);
                 padding: 40px 32px;
                 position: relative;
             ">
                 <span style="
                     position: absolute; top: -12px; left: 32px;
-                    background: #fff; color: var(--clr-accent);
+                    background: var(--clr-accent); color: #04121f;
                     font-size: 11px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase;
-                    padding: 4px 10px; border-radius: 20px;
+                    padding: 4px 10px;
                 ">Популярно</span>
-                <p style="font-size: 13px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: rgba(255,255,255,.75); margin: 0 0 16px;">Прокат коньков</p>
+                <p style="font-size: 13px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: var(--clr-accent); margin: 0 0 16px;">Прокат коньков</p>
                 <p style="font-size: 56px; font-weight: 800; letter-spacing: -2px; margin: 0 0 8px; line-height: 1;">150<span style="font-size: 28px; font-weight: 500;">₽</span></p>
-                <p style="color: rgba(255,255,255,.65); font-size: 14px; margin: 0 0 28px;">за 1 час аренды</p>
-                <ul style="list-style: none; padding: 0; margin: 0; color: rgba(255,255,255,.9); font-size: 15px; line-height: 2;">
+                <p style="color: rgba(248,250,252,.5); font-size: 14px; margin: 0 0 28px;">за 1 час аренды</p>
+                <ul style="list-style: none; padding: 0; margin: 0; color: rgba(248,250,252,.75); font-size: 15px; line-height: 2;">
                     <li>✓ Выбор размера и модели</li>
                     <li>✓ Аренда 1–4 часа</li>
                     <li>✓ Заточка включена</li>

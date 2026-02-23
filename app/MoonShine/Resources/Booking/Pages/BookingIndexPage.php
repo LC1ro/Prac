@@ -13,7 +13,6 @@ use MoonShine\UI\Components\Metrics\Wrapped\Metric;
 use MoonShine\UI\Fields\ID;
 use MoonShine\UI\Fields\Text;
 use MoonShine\UI\Fields\Number;
-use MoonShine\UI\Fields\Badge;
 use App\MoonShine\Resources\Booking\BookingResource;
 use MoonShine\Support\ListOf;
 use Throwable;
@@ -37,12 +36,7 @@ class BookingIndexPage extends IndexPage
             Text::make('Телефон', 'phone'),
             Number::make('Часы', 'hours'),
             Number::make('Сумма (₽)', 'total_price')->sortable(),
-            Badge::make('Статус', 'status')
-                ->map([
-                    'pending' => 'Ожидает оплаты',
-                    'paid'    => 'Оплачено',
-                ])
-                ->color(fn($value) => $value === 'paid' ? 'green' : 'yellow'),
+            Text::make('Статус', 'status'),
             Text::make('Код билета', 'ticket_code'),
         ];
     }

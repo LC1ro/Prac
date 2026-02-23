@@ -14,20 +14,20 @@
    Все цвета здесь — менять только их
    =========================== */
 :root {
-    --clr-bg:        #f4f6f8;
-    --clr-surface:   #ffffff;
-    --clr-primary:   #0f1117;
-    --clr-accent:    #2563eb;
-    --clr-accent-h:  #1d4ed8;
-    --clr-text:      #0f1117;
-    --clr-muted:     #64748b;
-    --clr-border:    #e2e8f0;
-    --clr-header-bg: #0f1117;
-    --clr-header-fg: #f8fafc;
+    --clr-bg:        #070d1f;
+    --clr-surface:   #0d1630;
+    --clr-primary:   #020a30;
+    --clr-accent:    #38bdf8;
+    --clr-accent-h:  #0ea5e9;
+    --clr-text:      #e2eeff;
+    --clr-muted:     #6b8db5;
+    --clr-border:    #1a2e52;
+    --clr-header-bg: #040810;
+    --clr-header-fg: #e2eeff;
 
     --radius:  10px;
-    --shadow:  0 4px 24px rgba(0,0,0,.08);
-    --shadow-hover: 0 8px 32px rgba(0,0,0,.14);
+    --shadow:  0 4px 24px rgba(0,0,0,.35);
+    --shadow-hover: 0 8px 32px rgba(0,0,0,.5);
     --transition: 0.22s ease;
 }
 
@@ -121,7 +121,7 @@ body {
 
 .btn-primary {
     background: var(--clr-accent);
-    color: #fff;
+    color: #04121f;
 }
 .btn-primary:hover {
     background: var(--clr-accent-h);

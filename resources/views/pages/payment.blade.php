@@ -64,7 +64,7 @@
                 <span style="
                     font-size: 11px; font-weight: 600; letter-spacing: 1px;
                     background: #fef9c3; color: #854d0e;
-                    padding: 2px 8px; border-radius: 20px;
+                    padding: 2px 8px;
                 ">ТЕСТ</span>
             </div>
 
